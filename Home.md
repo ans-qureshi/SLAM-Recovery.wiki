@@ -1,9 +1,6 @@
 # Welcome to the SLAM-Recovery wiki!
 
-<object width="425" height="350">
-  <param name="movie" value="https://youtu.be/Ru5zVv56EQk" />
-  <param name="wmode" value="transparent" />
-  <embed src="https://youtu.be/Ru5zVv56EQk"
-         type="application/x-shockwave-flash"
-         wmode="transparent" width="425" height="350" />
-</object>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=Ru5zVv56EQk
+" target="_blank"><img src="http://img.youtube.com/vi/Ru5zVv56EQk/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
